@@ -1,0 +1,14 @@
+C:\Users\hapko\UdpChatProject\UdpChatServer\bin\Debug\net8.0\UdpChatServer.exe
+C:\Users\hapko\UdpChatProject\UdpChatServer\bin\Debug\net8.0\UdpChatServer.deps.json
+C:\Users\hapko\UdpChatProject\UdpChatServer\bin\Debug\net8.0\UdpChatServer.runtimeconfig.json
+C:\Users\hapko\UdpChatProject\UdpChatServer\bin\Debug\net8.0\UdpChatServer.dll
+C:\Users\hapko\UdpChatProject\UdpChatServer\bin\Debug\net8.0\UdpChatServer.pdb
+C:\Users\hapko\UdpChatProject\UdpChatServer\obj\Debug\net8.0\UdpChatServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hapko\UdpChatProject\UdpChatServer\obj\Debug\net8.0\UdpChatServer.AssemblyInfoInputs.cache
+C:\Users\hapko\UdpChatProject\UdpChatServer\obj\Debug\net8.0\UdpChatServer.AssemblyInfo.cs
+C:\Users\hapko\UdpChatProject\UdpChatServer\obj\Debug\net8.0\UdpChatServer.csproj.CoreCompileInputs.cache
+C:\Users\hapko\UdpChatProject\UdpChatServer\obj\Debug\net8.0\UdpChatServer.dll
+C:\Users\hapko\UdpChatProject\UdpChatServer\obj\Debug\net8.0\refint\UdpChatServer.dll
+C:\Users\hapko\UdpChatProject\UdpChatServer\obj\Debug\net8.0\UdpChatServer.pdb
+C:\Users\hapko\UdpChatProject\UdpChatServer\obj\Debug\net8.0\UdpChatServer.genruntimeconfig.cache
+C:\Users\hapko\UdpChatProject\UdpChatServer\obj\Debug\net8.0\ref\UdpChatServer.dll

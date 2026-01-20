@@ -1,0 +1,14 @@
+C:\Users\hapko\UdpChatForms\UdpChatForms\bin\Debug\net10.0-windows\UdpChatForms.exe
+C:\Users\hapko\UdpChatForms\UdpChatForms\bin\Debug\net10.0-windows\UdpChatForms.deps.json
+C:\Users\hapko\UdpChatForms\UdpChatForms\bin\Debug\net10.0-windows\UdpChatForms.runtimeconfig.json
+C:\Users\hapko\UdpChatForms\UdpChatForms\bin\Debug\net10.0-windows\UdpChatForms.dll
+C:\Users\hapko\UdpChatForms\UdpChatForms\bin\Debug\net10.0-windows\UdpChatForms.pdb
+C:\Users\hapko\UdpChatForms\UdpChatForms\obj\Debug\net10.0-windows\UdpChatForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hapko\UdpChatForms\UdpChatForms\obj\Debug\net10.0-windows\UdpChatForms.AssemblyInfoInputs.cache
+C:\Users\hapko\UdpChatForms\UdpChatForms\obj\Debug\net10.0-windows\UdpChatForms.AssemblyInfo.cs
+C:\Users\hapko\UdpChatForms\UdpChatForms\obj\Debug\net10.0-windows\UdpChatForms.csproj.CoreCompileInputs.cache
+C:\Users\hapko\UdpChatForms\UdpChatForms\obj\Debug\net10.0-windows\UdpChatForms.dll
+C:\Users\hapko\UdpChatForms\UdpChatForms\obj\Debug\net10.0-windows\refint\UdpChatForms.dll
+C:\Users\hapko\UdpChatForms\UdpChatForms\obj\Debug\net10.0-windows\UdpChatForms.pdb
+C:\Users\hapko\UdpChatForms\UdpChatForms\obj\Debug\net10.0-windows\UdpChatForms.genruntimeconfig.cache
+C:\Users\hapko\UdpChatForms\UdpChatForms\obj\Debug\net10.0-windows\ref\UdpChatForms.dll
